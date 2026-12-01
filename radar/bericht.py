@@ -4,6 +4,7 @@ Text für die Benachrichtigung über neue Treffer (daten/neu.md)."""
 from __future__ import annotations
 
 import csv
+import os
 import datetime as dt
 from pathlib import Path
 
@@ -76,15 +77,26 @@ def schreibe(bekannt: dict, neu: list[dict], status: list[dict], erster_lauf: bo
     (WURZEL / "TREFFER.md").write_text("\n".join(md), encoding="utf-8")
 
     # Text für die Benachrichtigung
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    uebersicht = f"https://github.com/{repo}/blob/main/TREFFER.md" if repo else "TREFFER.md"
     if erster_lauf:
-        text = [f"Das Radar ist zum ersten Mal gelaufen und hat **{len(alle)} Vorlagen** gefunden, "
-                "die zu den Suchbegriffen passen. Ab jetzt melde ich nur noch neue Treffer.", "",
-                "Die vollständige Liste steht in **TREFFER.md**.", ""]
+        kopf = (f"Das Radar ist zum ersten Mal gelaufen und hat **{len(neu)} Vorlagen** gefunden, "
+                "die zu den Suchbegriffen passen. Ab jetzt melde ich nur noch neue Treffer.")
     else:
-        text = [f"Das Radar hat **{len(neu)} neue Vorlage(n)** gefunden:", "",
-                "| Datum | Kommune | Vorlage | Art / Gremium | Suchbegriff |", "|---|---|---|---|---|"]
-        text += [_zeile(e) for e in sorted(neu, key=_sortkey, reverse=True)]
-        text.append("")
+        kopf = f"Das Radar hat **{len(neu)} neue Vorlage(n)** gefunden."
+    text = [kopf, "", f"Übersicht mit allen Treffern und dem Stand der Systeme: {uebersicht}", "",
+            "| Datum | Kommune | Vorlage | Art / Gremium | Suchbegriff |", "|---|---|---|---|---|"]
+    laenge, weggelassen = 0, 0
+    for e in sorted(neu, key=_sortkey, reverse=True):
+        z = _zeile(e)
+        laenge += len(z) + 1
+        if laenge > 55000:  # GitHub erlaubt max. 65.536 Zeichen pro Eintrag
+            weggelassen += 1
+            continue
+        text.append(z)
+    if weggelassen:
+        text.append(f"\n… und {weggelassen} weitere, siehe Übersicht.")
+    text.append("")
     probleme = [s for s in status if s["status"] not in ("ok", "kein Adapter")]
     if probleme:
         text.append(f"<details><summary>{len(probleme)} Systeme konnten nicht durchsucht werden</summary>\n")
