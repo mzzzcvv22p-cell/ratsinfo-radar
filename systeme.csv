@@ -1,0 +1,62 @@
+name;kreis;verband;adapter;adresse;hinweis
+Bochum;-;Emscher;sdnet;https://bochum.ratsinfomanagement.net;
+Bottrop;-;beide;sdnet;https://ratsinfo-bottrop.de;
+Castrop-Rauxel;Kreis Recklinghausen;Emscher;gremieninfo;https://castroprauxel.gremien.info;
+Datteln;Kreis Recklinghausen;beide;gremieninfo;https://datteln.gremien.info;
+Dinslaken;Kreis Wesel;beide;sdnet;https://ris.dinslaken.de;
+Dortmund;-;beide;offen;https://rathaus.dortmund.de/dosys/gremrech.nsf;Eigenes System (DOSYS), Adapter fehlt noch
+Duisburg;-;Emscher;sessionnet;https://sessionnet.owl-it.de/duisburg/bi;
+Essen;-;Emscher;sdnet;https://ris.essen.de;
+Gelsenkirchen;-;beide;offen;https://ratsinfo.gelsenkirchen.de/ratsinfo/gelsenkirchen/Meeting.html;Adapter fehlt noch
+Gladbeck;Kreis Recklinghausen;beide;offen;https://www.gladbeck.de/Rathaus_Politik/Politik/Rat_der_Stadt/RatsInfoSystem.asp;RIS-Adresse noch unbekannt
+Herne;-;Emscher;allris;https://www.herne.de/allris;
+Herten;Kreis Recklinghausen;beide;gremieninfo;https://herten.gremien.info;
+Holzwickede;Kreis Unna;beide;gremieninfo;https://holzwickede.gremien.info;
+Lünen;Kreis Unna;beide;sdnet;https://luenen.ratsinfomanagement.net;
+Mülheim an der Ruhr;-;Emscher;allris;https://ratsinfo.muelheim-ruhr.de/buerger;
+Oberhausen;-;beide;allris;https://ratsinfo.oberhausen.de;
+Recklinghausen;Kreis Recklinghausen;beide;gremieninfo;https://stadt-recklinghausen.gremien.info;
+Voerde;Kreis Wesel;beide;sdnet;https://ris.voerde.de;
+Waltrop;Kreis Recklinghausen;beide;gremieninfo;https://waltrop.gremien.info;
+Witten;Ennepe-Ruhr-Kreis;Emscher;sessionnet;https://secure.stadt-witten.de/session/bis;
+Ahlen;Kreis Warendorf;Lippe;offen;https://www.ahlen.de/rathaus-und-politik/rat-und-buerger;RIS-Adresse noch unbekannt
+Bad Sassendorf;Kreis Soest;Lippe;sessionnet;https://sessionnet.owl-it.de/badsassendorf/bi;
+Bergkamen;Kreis Unna;Lippe;sessionnet;https://ris.bergkamen.de/bi;
+Bönen;Kreis Unna;Lippe;sdnet;https://rim.boenen.de;
+Borken;Kreis Borken;Lippe;sessionnet;https://bi.borken.de;
+Dorsten;Kreis Recklinghausen;Lippe;gremieninfo;https://dorsten.gremien.info;
+Dülmen;Kreis Coesfeld;Lippe;sessionnet;https://sessionweb.duelmen.de/bi;
+Ense;Kreis Soest;Lippe;offen;https://www.gemeinde-ense.de/politik-verwaltung/politik/buergerinformationssystem;RIS-Adresse noch unbekannt
+Fröndenberg/Ruhr;Kreis Unna;Lippe;sessionnet;https://sessionnet.owl-it.de/froendenberg_ruhr/bi;
+Haltern am See;Kreis Recklinghausen;Lippe;gremieninfo;https://haltern.gremien.info;
+Hamm;-;Lippe;sdnet;https://ratsinfo.hamm.de;
+Havixbeck;Kreis Coesfeld;Lippe;sessionnet;https://www.ris-havixbeck.de/bi;
+Heiden;Kreis Borken;Lippe;offen;https://www.heiden.de/buergerservice/dienstleistungen/rats-und-ausschussangelegenheiten-900000088-0.html;RIS-Adresse noch unbekannt
+Hünxe;Kreis Wesel;Lippe;sdnet;https://ris.huenxe.de;
+Kamen;Kreis Unna;Lippe;sessionnet;https://ratsinfo.kamen.de/bi;
+Lüdinghausen;Kreis Coesfeld;Lippe;sessionnet;https://www.stadt-luedinghausen.de/sessionnet/buergerinfo;
+Marl;Kreis Recklinghausen;Lippe;gremieninfo;https://marl.gremien.info;
+Möhnesee;Kreis Soest;Lippe;offen;https://www.gemeinde-moehnesee.de/politik/ratsinformationssystem/;RIS-Adresse noch unbekannt
+Nordkirchen;Kreis Coesfeld;Lippe;sessionnet;https://sessionnet.owl-it.de/nordkirchen/bi;
+Nottuln;Kreis Coesfeld;Lippe;sessionnet;https://www.nottuln.de/sessionnet/sessionnetbi;
+Oer-Erkenschwick;Kreis Recklinghausen;Lippe;gremieninfo;https://oer-erkenschwick.gremien.info;
+Olfen;Kreis Coesfeld;Lippe;sessionnet;https://ratsinfo.olfen.de/bi;
+Raesfeld;Kreis Borken;Lippe;sdnet;https://raesfeld.ratsinfomanagement.net;
+Reken;Kreis Borken;Lippe;sdnet;https://reken.ratsinfomanagement.net;
+Schermbeck;Kreis Wesel;Lippe;sdnet;https://ris.schermbeck.de;
+Selm;Kreis Unna;Lippe;allris;https://www.sitzungsdienst-selm.de/bi;
+Senden;Kreis Coesfeld;Lippe;sessionnet;https://sessionnet.owl-it.de/gemeinde-senden/bi;
+Soest;Kreis Soest;Lippe;allris;https://www.soest.sitzung-online.de/public;
+Unna;Kreis Unna;Lippe;sessionnet;https://sessionnet.owl-it.de/unna/bi;
+Welver;Kreis Soest;Lippe;offen;https://welver.ris-portal.de/web/ratsinformation/startseite;Anbieter unbekannt, Adapter fehlt noch
+Werl;Kreis Soest;Lippe;sessionnet;https://sessionnet.owl-it.de/werl/BI;
+Werne;Kreis Unna;Lippe;sessionnet;https://buergerinfo.werne.de/sessionnet/buergerinfo;
+Wesel;Kreis Wesel;Lippe;sdnet;https://ris.wesel.de;
+Kreis Recklinghausen;-;beide;gremieninfo;https://kvrecklinghausen.gremien.info;
+Kreis Unna;-;beide;sessionnet;https://sessionnet.kreis-unna.de/sessionnet/bi;
+Kreis Wesel;-;beide;sdnet;https://kis.kreis-wesel.de;
+Ennepe-Ruhr-Kreis;-;Emscher;sessionnet;https://sessionnet.owl-it.de/en-kreis/bi;
+Kreis Borken;-;Lippe;sessionnet;https://secure.kreis-borken.de/BI;
+Kreis Coesfeld;-;Lippe;sessionnet;https://kreistagsinfo.kreis-coesfeld.de/bi;
+Kreis Soest;-;Lippe;allris;https://politik.kreis-soest.de/bi;
+Kreis Warendorf;-;Lippe;sessionnet;https://www.kreis-warendorf.de/w1/sessionnet/bi;

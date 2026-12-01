@@ -1,0 +1,60 @@
+name: Ratsinfo-Radar
+
+on:
+  schedule:
+    - cron: "30 4 * * *"   # täglich um 5:30 Uhr (Winterzeit) / 6:30 Uhr (Sommerzeit)
+  workflow_dispatch:        # Knopf "Run workflow" zum manuellen Starten
+
+permissions:
+  contents: write   # Ergebnisse ins Repository speichern
+  issues: write     # Benachrichtigung über neue Treffer
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+
+      - name: Ratsinformationssysteme durchsuchen
+        id: scan
+        run: python -m radar.scan
+
+      - name: Ergebnisse speichern
+        run: |
+          git config user.name "Ratsinfo-Radar"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daten TREFFER.md
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+          else
+            git commit -m "Radar-Lauf $(date +'%d.%m.%Y')"
+            git push
+          fi
+
+      - name: Benachrichtigung bei neuen Treffern
+        if: steps.scan.outputs.neu != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ steps.scan.outputs.erster_lauf }}" = "ja" ]; then
+            titel="Radar gestartet: erste Ergebnisse vom $(date +'%d.%m.%Y')"
+          else
+            titel="${{ steps.scan.outputs.neu }} neue Vorlage(n) am $(date +'%d.%m.%Y')"
+          fi
+          gh issue create --repo "${{ github.repository }}" \
+            --title "$titel" \
+            --body-file daten/neu.md \
+            --assignee "${{ github.repository_owner }}"

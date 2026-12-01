@@ -1,0 +1,12 @@
+# Suchbegriffe für das Ratsinfo-Radar
+# Eine Zeile = ein Suchbegriff. Zeilen mit # werden ignoriert.
+# Die meisten Systeme finden auch längere Wörter, die mit dem Begriff beginnen:
+# "Abwasserwärme" findet also auch "Abwasserwärmenutzung" oder "Abwasserwärmepumpe".
+# Bei Begriffen aus mehreren Wörtern müssen alle Wörter im Titel oder Textauszug vorkommen.
+
+Abwasserwärme
+Abwasserwaerme
+Wärme aus Abwasser
+Aquathermie
+Schwammstadt
+Schwamm-Stadt
