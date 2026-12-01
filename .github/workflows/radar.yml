@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "30 4 * * *"   # täglich um 5:30 Uhr (Winterzeit) / 6:30 Uhr (Sommerzeit)
   workflow_dispatch:        # Knopf "Run workflow" zum manuellen Starten
+    inputs:
+      letzten_report_senden:
+        description: "Letzten Report vor dem Lauf noch einmal per E-Mail verschicken"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # Ergebnisse ins Repository speichern
@@ -28,6 +33,15 @@ jobs:
       - name: Abhängigkeiten installieren
         run: pip install -r requirements.txt
 
+      - name: Letzten Report erneut per E-Mail senden
+        if: inputs.letzten_report_senden && hashFiles('daten/neu.html') != ''
+        env:
+          SMTP_BENUTZER: ${{ secrets.SMTP_BENUTZER }}
+          SMTP_PASSWORT: ${{ secrets.SMTP_PASSWORT }}
+          SMTP_SERVER: ${{ vars.SMTP_SERVER }}
+          SMTP_PORT: ${{ vars.SMTP_PORT }}
+        run: 'python -m radar.mail "Ratsinfo-Radar – aktueller Report"'
+
       - name: Ratsinformationssysteme durchsuchen
         id: scan
         run: python -m radar.scan
@@ -44,17 +58,31 @@ jobs:
             git push
           fi
 
-      - name: Benachrichtigung bei neuen Treffern
+      - name: Betreff festlegen
+        id: betreff
+        if: steps.scan.outputs.neu != '0'
+        run: |
+          if [ "${{ steps.scan.outputs.erster_lauf }}" = "ja" ]; then
+            echo "titel=Ratsinfo-Radar gestartet: erste Ergebnisse vom $(date +'%d.%m.%Y')" >> "$GITHUB_OUTPUT"
+          else
+            echo "titel=Ratsinfo-Radar: ${{ steps.scan.outputs.neu }} neue Vorlage(n) am $(date +'%d.%m.%Y')" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Benachrichtigung auf GitHub (Issue)
         if: steps.scan.outputs.neu != '0'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "${{ steps.scan.outputs.erster_lauf }}" = "ja" ]; then
-            titel="Radar gestartet: erste Ergebnisse vom $(date +'%d.%m.%Y')"
-          else
-            titel="${{ steps.scan.outputs.neu }} neue Vorlage(n) am $(date +'%d.%m.%Y')"
-          fi
           gh issue create --repo "${{ github.repository }}" \
-            --title "$titel" \
+            --title "${{ steps.betreff.outputs.titel }}" \
             --body-file daten/neu.md \
             --assignee "${{ github.repository_owner }}"
+
+      - name: E-Mail an die Empfängerliste
+        if: steps.scan.outputs.neu != '0'
+        env:
+          SMTP_BENUTZER: ${{ secrets.SMTP_BENUTZER }}
+          SMTP_PASSWORT: ${{ secrets.SMTP_PASSWORT }}
+          SMTP_SERVER: ${{ vars.SMTP_SERVER }}
+          SMTP_PORT: ${{ vars.SMTP_PORT }}
+        run: python -m radar.mail "${{ steps.betreff.outputs.titel }}"

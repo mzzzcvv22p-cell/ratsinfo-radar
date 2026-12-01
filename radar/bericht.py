@@ -103,3 +103,37 @@ def schreibe(bekannt: dict, neu: list[dict], status: list[dict], erster_lauf: bo
         text += [f"- {s['name']}: {s['status']} {('(' + s['info'] + ')') if s['info'] else ''}" for s in probleme]
         text.append("\n</details>")
     (DATEN / "neu.md").write_text("\n".join(text), encoding="utf-8")
+    (DATEN / "neu.html").write_text(_html(kopf, uebersicht, neu, probleme), encoding="utf-8")
+
+
+def _html(kopf: str, uebersicht: str, neu: list[dict], probleme: list[dict]) -> str:
+    """E-Mail-Fassung des Reports (einfaches HTML, das alle Mailprogramme anzeigen)."""
+    from html import escape as e
+    kopf_html = e(kopf).replace("**", "")
+    zeilen = []
+    for t in sorted(neu, key=_sortkey, reverse=True):
+        auszug = f'<br><span style="color:#666;font-size:12px">{e(t["auszug"][:250])}</span>' if t.get("auszug") else ""
+        zeilen.append(
+            "<tr>"
+            f'<td style="padding:6px;border-bottom:1px solid #ddd;white-space:nowrap">{e(t.get("datum") or "–")}</td>'
+            f'<td style="padding:6px;border-bottom:1px solid #ddd">{e(t["system"])}</td>'
+            f'<td style="padding:6px;border-bottom:1px solid #ddd"><a href="{e(t["url"])}">{e(t["titel"][:200])}</a>{auszug}</td>'
+            f'<td style="padding:6px;border-bottom:1px solid #ddd">{e(t.get("art", ""))}</td>'
+            f'<td style="padding:6px;border-bottom:1px solid #ddd">{e(", ".join(t.get("begriffe", [])))}</td>'
+            "</tr>")
+    probleme_html = ""
+    if probleme:
+        probleme_html = ("<p style='color:#666;font-size:12px'>Nicht durchsucht werden konnten: "
+                         + e(", ".join(f"{s['name']} ({s['status']})" for s in probleme)) + "</p>")
+    return f"""<!doctype html><html><body style="font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#222">
+<p>{kopf_html}</p>
+<p><a href="{e(uebersicht)}">Übersicht mit allen Treffern auf GitHub</a></p>
+<table style="border-collapse:collapse;width:100%">
+<tr style="background:#f0f3f6;text-align:left">
+<th style="padding:6px">Datum</th><th style="padding:6px">Kommune</th><th style="padding:6px">Vorlage</th>
+<th style="padding:6px">Art / Gremium</th><th style="padding:6px">Suchbegriff</th></tr>
+{''.join(zeilen)}
+</table>
+{probleme_html}
+<p style="color:#666;font-size:12px">Automatisch erstellt vom Ratsinfo-Radar.</p>
+</body></html>"""

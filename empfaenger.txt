@@ -1,0 +1,5 @@
+# Empfänger des Ratsinfo-Radar-Reports
+# Eine E-Mail-Adresse pro Zeile. Zeilen mit # werden ignoriert.
+# Alle Empfänger bekommen die Mail als Blindkopie (sie sehen sich nicht gegenseitig).
+
+alexander.knickmeier@icloud.com
