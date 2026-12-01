@@ -240,6 +240,8 @@ def allris(s: requests.Session, adresse: str, begriff: str) -> list[dict]:
     if r.status_code == 404:
         raise NichtUnterstuetzt("ALLRIS-4-Suche nicht gefunden (ältere ALLRIS-Version?)")
     _pruefe_antwort(r)
+    if "allris" not in r.text.lower():
+        raise NichtUnterstuetzt("Antwort sieht nicht nach ALLRIS 4 aus")
     soup = BeautifulSoup(r.text, "html.parser")
     treffer = []
     for a in soup.select("a[href*='vo020?VOLFDNR=']"):

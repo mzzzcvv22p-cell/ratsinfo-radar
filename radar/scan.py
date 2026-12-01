@@ -14,7 +14,6 @@ import os
 import re
 import sys
 import time
-import unicodedata
 from pathlib import Path
 
 from . import bericht
@@ -36,20 +35,16 @@ def lade_begriffe() -> list[str]:
     return [z.strip() for z in zeilen if z.strip() and not z.strip().startswith("#")]
 
 
-def _norm(t: str) -> str:
-    t = t.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")
-    t = unicodedata.normalize("NFKD", t)
-    return re.sub(r"[^a-z0-9]+", "", t)
-
-
 def passt(treffer: dict, begriff: str) -> bool:
-    """Bei Begriffen aus mehreren Wörtern müssen alle Wörter (außer Füllwörtern)
-    im Titel oder Auszug stehen. Einzelwörter vertrauen wir der Suche des Systems."""
-    woerter = [w for w in re.split(r"\s+", begriff) if w.lower() not in {"aus", "der", "die", "das", "von", "und"}]
+    """Begriffe aus mehreren Wörtern (z. B. "Wärme aus Abwasser") müssen als
+    zusammenhängende Wortfolge im Titel oder Textauszug stehen. Bei Einzelwörtern
+    vertrauen wir der Suche des Systems."""
+    woerter = begriff.split()
     if len(woerter) <= 1:
         return True
-    text = _norm(treffer.get("titel", "") + " " + treffer.get("auszug", ""))
-    return all(_norm(w) in text for w in woerter)
+    muster = r"\b" + r"[\W_]+".join(re.escape(w.lower()) for w in woerter)
+    text = (treffer.get("titel", "") + " " + treffer.get("auszug", "")).lower()
+    return re.search(muster, text) is not None
 
 
 def scanne(nur: list[str] | None = None) -> None:
