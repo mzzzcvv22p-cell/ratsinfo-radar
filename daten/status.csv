@@ -1,0 +1,62 @@
+﻿system;status;treffer;info
+Bochum;gesperrt;0;HTTP 403, Bot-Schutz oder Firewall
+Bottrop;ok;7;
+Castrop-Rauxel;ok;33;
+Datteln;ok;22;
+Dinslaken;ok;4;
+Dortmund;kein Adapter;0;Eigenes System (DOSYS), Adapter fehlt noch
+Duisburg;ok;2;
+Essen;ok;28;
+Gelsenkirchen;kein Adapter;0;Adapter fehlt noch
+Gladbeck;kein Adapter;0;RIS-Adresse noch unbekannt
+Herne;gesperrt;0;HTTP 200, Bot-Schutz oder Firewall
+Herten;ok;6;
+Holzwickede;ok;4;
+Lünen;gesperrt;0;HTTP 403, Bot-Schutz oder Firewall
+Mülheim an der Ruhr;nicht unterstützt;0;ALLRIS-4-Suche nicht gefunden (ältere ALLRIS-Version?)
+Oberhausen;ok;0;
+Recklinghausen;ok;28;
+Voerde;ok;0;
+Waltrop;ok;14;
+Witten;ok;0;
+Ahlen;kein Adapter;0;RIS-Adresse noch unbekannt
+Bad Sassendorf;ok;0;
+Bergkamen;ok;0;
+Bönen;ok;3;
+Borken;ok;3;
+Dorsten;ok;20;
+Dülmen;ok;0;
+Ense;kein Adapter;0;RIS-Adresse noch unbekannt
+Fröndenberg/Ruhr;ok;1;
+Haltern am See;ok;19;
+Hamm;gesperrt;0;HTTP 403, Bot-Schutz oder Firewall
+Havixbeck;ok;0;
+Heiden;kein Adapter;0;RIS-Adresse noch unbekannt
+Hünxe;ok;0;
+Kamen;Fehler;0;ConnectTimeout: HTTPSConnectionPool(host='ratsinfo.kamen.de', port=443): Max retries exceeded with url: /bi/vo0040.asp (Caused by ConnectTimeoutError(<HTTPSConnection(host='ratsinfo.kamen.de', port=44
+Lüdinghausen;ok;0;
+Marl;ok;21;
+Möhnesee;kein Adapter;0;RIS-Adresse noch unbekannt
+Nordkirchen;ok;0;
+Nottuln;ok;0;
+Oer-Erkenschwick;ok;0;
+Olfen;Fehler;0;ConnectTimeout: HTTPSConnectionPool(host='ratsinfo.olfen.de', port=443): Max retries exceeded with url: /bi/vo0040.asp (Caused by ConnectTimeoutError(<HTTPSConnection(host='ratsinfo.olfen.de', port=44
+Raesfeld;gesperrt;0;HTTP 403, Bot-Schutz oder Firewall
+Reken;gesperrt;0;HTTP 403, Bot-Schutz oder Firewall
+Schermbeck;ok;0;
+Selm;nicht unterstützt;0;ALLRIS-4-Suche nicht gefunden (ältere ALLRIS-Version?)
+Senden;ok;0;
+Soest;ok;0;
+Unna;ok;1;
+Welver;kein Adapter;0;Anbieter unbekannt, Adapter fehlt noch
+Werl;ok;0;
+Werne;Fehler;0;ConnectTimeout: HTTPSConnectionPool(host='buergerinfo.werne.de', port=443): Max retries exceeded with url: /sessionnet/buergerinfo/vo0040.asp (Caused by ConnectTimeoutError(<HTTPSConnection(host='buer
+Wesel;ok;2;
+Kreis Recklinghausen;ok;3;
+Kreis Unna;ok;1;
+Kreis Wesel;ok;0;
+Ennepe-Ruhr-Kreis;ok;0;
+Kreis Borken;gesperrt;0;HTTP 403, Bot-Schutz oder Firewall
+Kreis Coesfeld;ok;0;
+Kreis Soest;Fehler;0;ConnectionError: HTTPSConnectionPool(host='politik.kreis-soest.de', port=443): Max retries exceeded with url: /bi/vo040?ORDER=score&SUCHWORT=Abwasserw%C3%A4rme&BEGINN=20211201&ENDE=20271201 (Caused by
+Kreis Warendorf;ok;0;
