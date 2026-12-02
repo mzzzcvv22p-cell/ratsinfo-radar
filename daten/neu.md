@@ -19,6 +19,6 @@ Das Radar hat **0 neue Vorlage(n)** gefunden.
 - Selm: nicht unterstützt (ALLRIS-4-Suche nicht gefunden (ältere ALLRIS-Version?))
 - Werne: Fehler (ConnectTimeout: HTTPSConnectionPool(host='buergerinfo.werne.de', port=443): Max retries exceeded with url: /sessionnet/buergerinfo/vo0040.asp (Caused by ConnectTimeoutError(<HTTPSConnection(host='buer)
 - Kreis Borken: gesperrt (HTTP 403, Bot-Schutz oder Firewall)
-- Kreis Soest: Fehler (ConnectionError: HTTPSConnectionPool(host='politik.kreis-soest.de', port=443): Max retries exceeded with url: /bi/vo040?ORDER=score&SUCHWORT=Abwasserw%C3%A4rme&BEGINN=20211201&ENDE=20271201 (Caused by)
+- Kreis Soest: Fehler (ConnectionError: HTTPSConnectionPool(host='politik.kreis-soest.de', port=443): Max retries exceeded with url: /bi/vo040?ORDER=score&SUCHWORT=Abwasserw%C3%A4rme&BEGINN=20211202&ENDE=20271202 (Caused by)
 
 </details>

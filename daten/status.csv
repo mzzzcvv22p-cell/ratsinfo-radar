@@ -58,5 +58,5 @@ Kreis Wesel;ok;0;
 Ennepe-Ruhr-Kreis;ok;0;
 Kreis Borken;gesperrt;0;HTTP 403, Bot-Schutz oder Firewall
 Kreis Coesfeld;ok;0;
-Kreis Soest;Fehler;0;ConnectionError: HTTPSConnectionPool(host='politik.kreis-soest.de', port=443): Max retries exceeded with url: /bi/vo040?ORDER=score&SUCHWORT=Abwasserw%C3%A4rme&BEGINN=20211201&ENDE=20271201 (Caused by
+Kreis Soest;Fehler;0;ConnectionError: HTTPSConnectionPool(host='politik.kreis-soest.de', port=443): Max retries exceeded with url: /bi/vo040?ORDER=score&SUCHWORT=Abwasserw%C3%A4rme&BEGINN=20211202&ENDE=20271202 (Caused by
 Kreis Warendorf;ok;0;
