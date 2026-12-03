@@ -1,6 +1,6 @@
 # Ratsinfo-Radar: Treffer
 
-Letzter Lauf: 02.12.2026 06:57 Uhr · 40 von 61 Systemen erfolgreich durchsucht · 218 Vorlagen bekannt, davon 0 neu in diesem Lauf.
+Letzter Lauf: 03.12.2026 07:19 Uhr · 40 von 61 Systemen erfolgreich durchsucht · 218 Vorlagen bekannt, davon 0 neu in diesem Lauf.
 
 Die Tabelle ist nach dem Tag sortiert, an dem das Radar die Vorlage zum ersten Mal gefunden hat. Alle Daten gibt es auch als Tabelle für Excel: [daten/treffer.csv](daten/treffer.csv).
 
@@ -289,7 +289,7 @@ Die Tabelle ist nach dem Tag sortiert, an dem das Radar die Vorlage zum ersten M
 | Ennepe-Ruhr-Kreis | ✅ ok | 0 |  |
 | Kreis Borken | ⛔ gesperrt | 0 | HTTP 403, Bot-Schutz oder Firewall |
 | Kreis Coesfeld | ✅ ok | 0 |  |
-| Kreis Soest | ❌ Fehler | 0 | ConnectionError: HTTPSConnectionPool(host='politik.kreis-soest.de', port=443): Max retries exceeded with url: /bi/vo040?ORDER=score&SUCHWORT=Abwasserw%C3%A4rme&BEGINN=20211202&ENDE=20271202 (Caused by |
+| Kreis Soest | ❌ Fehler | 0 | ConnectionError: HTTPSConnectionPool(host='politik.kreis-soest.de', port=443): Max retries exceeded with url: /bi/vo040?ORDER=score&SUCHWORT=Abwasserw%C3%A4rme&BEGINN=20211203&ENDE=20271203 (Caused by |
 | Kreis Warendorf | ✅ ok | 0 |  |
 
 Legende: ✅ durchsucht · ⛔ System blockiert automatische Abrufe · ⚠️ Suchfunktion nicht erkannt · ❌ technischer Fehler (z. B. Seite nicht erreichbar) · ➖ noch kein Adapter / Adresse unbekannt
