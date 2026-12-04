@@ -1,6 +1,6 @@
 # Ratsinfo-Radar: Treffer
 
-Letzter Lauf: 03.12.2026 07:19 Uhr · 40 von 61 Systemen erfolgreich durchsucht · 218 Vorlagen bekannt, davon 0 neu in diesem Lauf.
+Letzter Lauf: 04.12.2026 06:00 Uhr · 38 von 61 Systemen erfolgreich durchsucht · 218 Vorlagen bekannt, davon 0 neu in diesem Lauf.
 
 Die Tabelle ist nach dem Tag sortiert, an dem das Radar die Vorlage zum ersten Mal gefunden hat. Alle Daten gibt es auch als Tabelle für Excel: [daten/treffer.csv](daten/treffer.csv).
 
@@ -256,7 +256,7 @@ Die Tabelle ist nach dem Tag sortiert, an dem das Radar die Vorlage zum ersten M
 | Bönen | ✅ ok | 3 |  |
 | Borken | ✅ ok | 3 |  |
 | Dorsten | ✅ ok | 20 |  |
-| Dülmen | ✅ ok | 0 |  |
+| Dülmen | ❌ Fehler | 0 | HTTPError: 502 Server Error: Bad Gateway for url: https://sessionweb.duelmen.de/bi/vo0040.asp |
 | Ense | ➖ kein Adapter | 0 | RIS-Adresse noch unbekannt |
 | Fröndenberg/Ruhr | ✅ ok | 1 |  |
 | Haltern am See | ✅ ok | 19 |  |
@@ -288,8 +288,8 @@ Die Tabelle ist nach dem Tag sortiert, an dem das Radar die Vorlage zum ersten M
 | Kreis Wesel | ✅ ok | 0 |  |
 | Ennepe-Ruhr-Kreis | ✅ ok | 0 |  |
 | Kreis Borken | ⛔ gesperrt | 0 | HTTP 403, Bot-Schutz oder Firewall |
-| Kreis Coesfeld | ✅ ok | 0 |  |
-| Kreis Soest | ❌ Fehler | 0 | ConnectionError: HTTPSConnectionPool(host='politik.kreis-soest.de', port=443): Max retries exceeded with url: /bi/vo040?ORDER=score&SUCHWORT=Abwasserw%C3%A4rme&BEGINN=20211203&ENDE=20271203 (Caused by |
+| Kreis Coesfeld | ❌ Fehler | 0 | ReadTimeout: HTTPSConnectionPool(host='kreistagsinfo.kreis-coesfeld.de', port=443): Read timed out. (read timeout=60) |
+| Kreis Soest | ❌ Fehler | 0 | ConnectionError: HTTPSConnectionPool(host='politik.kreis-soest.de', port=443): Max retries exceeded with url: /bi/vo040?ORDER=score&SUCHWORT=Abwasserw%C3%A4rme&BEGINN=20211204&ENDE=20271204 (Caused by |
 | Kreis Warendorf | ✅ ok | 0 |  |
 
 Legende: ✅ durchsucht · ⛔ System blockiert automatische Abrufe · ⚠️ Suchfunktion nicht erkannt · ❌ technischer Fehler (z. B. Seite nicht erreichbar) · ➖ noch kein Adapter / Adresse unbekannt
