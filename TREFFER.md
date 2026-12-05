@@ -1,11 +1,13 @@
 # Ratsinfo-Radar: Treffer
 
-Letzter Lauf: 04.12.2026 06:00 Uhr · 38 von 61 Systemen erfolgreich durchsucht · 218 Vorlagen bekannt, davon 0 neu in diesem Lauf.
+Letzter Lauf: 05.12.2026 05:48 Uhr · 40 von 61 Systemen erfolgreich durchsucht · 219 Vorlagen bekannt, davon 1 neu in diesem Lauf.
 
 Die Tabelle ist nach dem Tag sortiert, an dem das Radar die Vorlage zum ersten Mal gefunden hat. Alle Daten gibt es auch als Tabelle für Excel: [daten/treffer.csv](daten/treffer.csv).
 
 | Datum | Kommune | Vorlage | Art / Gremium | Suchbegriff |
 |---|---|---|---|---|
+| **gefunden am 05.12.2026** | | | | |
+| – | Dorsten | [Ziele und Arbeitsprogramme der Stadtämter 2027](https://dorsten.gremien.info/submission?id=20263010100378) | Beschlussvorlage | Schwammstadt |
 | **gefunden am 01.12.2026** | | | | |
 | 03.12.2026 | Essen | [Neugestaltung der zentralen Innenstadtbereiche - Ergebnis des Realisierungswettbewerbs "Grün-blaues Innenstadtband / Marktkirchenumfeld"](https://ris.essen.de/vorgang/?__=UGhVM0hpd2NXNFdFcExjZWdxvvZk3wS3Rxp8je1tiWw) | Vorlage · Ausschuss für Stadtentwicklung, -planung und Bauen | Schwammstadt |
 | 24.11.2026 | Marl | [Antrag der CDU-Fraktion betr. Ökologische Aufwertung und Entsieglung der Grünfläche im Bereich Dammstraße/Ophoffstraße/Friedrich-Ebert-Straße Alt-Marl](https://marl.gremien.info/submission?id=20262411100713) | Antrag | Schwammstadt |
@@ -255,8 +257,8 @@ Die Tabelle ist nach dem Tag sortiert, an dem das Radar die Vorlage zum ersten M
 | Bergkamen | ✅ ok | 0 |  |
 | Bönen | ✅ ok | 3 |  |
 | Borken | ✅ ok | 3 |  |
-| Dorsten | ✅ ok | 20 |  |
-| Dülmen | ❌ Fehler | 0 | HTTPError: 502 Server Error: Bad Gateway for url: https://sessionweb.duelmen.de/bi/vo0040.asp |
+| Dorsten | ✅ ok | 21 |  |
+| Dülmen | ✅ ok | 0 |  |
 | Ense | ➖ kein Adapter | 0 | RIS-Adresse noch unbekannt |
 | Fröndenberg/Ruhr | ✅ ok | 1 |  |
 | Haltern am See | ✅ ok | 19 |  |
@@ -288,8 +290,8 @@ Die Tabelle ist nach dem Tag sortiert, an dem das Radar die Vorlage zum ersten M
 | Kreis Wesel | ✅ ok | 0 |  |
 | Ennepe-Ruhr-Kreis | ✅ ok | 0 |  |
 | Kreis Borken | ⛔ gesperrt | 0 | HTTP 403, Bot-Schutz oder Firewall |
-| Kreis Coesfeld | ❌ Fehler | 0 | ReadTimeout: HTTPSConnectionPool(host='kreistagsinfo.kreis-coesfeld.de', port=443): Read timed out. (read timeout=60) |
-| Kreis Soest | ❌ Fehler | 0 | ConnectionError: HTTPSConnectionPool(host='politik.kreis-soest.de', port=443): Max retries exceeded with url: /bi/vo040?ORDER=score&SUCHWORT=Abwasserw%C3%A4rme&BEGINN=20211204&ENDE=20271204 (Caused by |
+| Kreis Coesfeld | ✅ ok | 0 |  |
+| Kreis Soest | ❌ Fehler | 0 | ConnectionError: HTTPSConnectionPool(host='politik.kreis-soest.de', port=443): Max retries exceeded with url: /bi/vo040?ORDER=score&SUCHWORT=Abwasserw%C3%A4rme&BEGINN=20211205&ENDE=20271205 (Caused by |
 | Kreis Warendorf | ✅ ok | 0 |  |
 
 Legende: ✅ durchsucht · ⛔ System blockiert automatische Abrufe · ⚠️ Suchfunktion nicht erkannt · ❌ technischer Fehler (z. B. Seite nicht erreichbar) · ➖ noch kein Adapter / Adresse unbekannt

@@ -24,8 +24,8 @@ Bad Sassendorf;ok;0;
 Bergkamen;ok;0;
 Bönen;ok;3;
 Borken;ok;3;
-Dorsten;ok;20;
-Dülmen;Fehler;0;HTTPError: 502 Server Error: Bad Gateway for url: https://sessionweb.duelmen.de/bi/vo0040.asp
+Dorsten;ok;21;
+Dülmen;ok;0;
 Ense;kein Adapter;0;RIS-Adresse noch unbekannt
 Fröndenberg/Ruhr;ok;1;
 Haltern am See;ok;19;
@@ -57,6 +57,6 @@ Kreis Unna;ok;1;
 Kreis Wesel;ok;0;
 Ennepe-Ruhr-Kreis;ok;0;
 Kreis Borken;gesperrt;0;HTTP 403, Bot-Schutz oder Firewall
-Kreis Coesfeld;Fehler;0;ReadTimeout: HTTPSConnectionPool(host='kreistagsinfo.kreis-coesfeld.de', port=443): Read timed out. (read timeout=60)
-Kreis Soest;Fehler;0;ConnectionError: HTTPSConnectionPool(host='politik.kreis-soest.de', port=443): Max retries exceeded with url: /bi/vo040?ORDER=score&SUCHWORT=Abwasserw%C3%A4rme&BEGINN=20211204&ENDE=20271204 (Caused by
+Kreis Coesfeld;ok;0;
+Kreis Soest;Fehler;0;ConnectionError: HTTPSConnectionPool(host='politik.kreis-soest.de', port=443): Max retries exceeded with url: /bi/vo040?ORDER=score&SUCHWORT=Abwasserw%C3%A4rme&BEGINN=20211205&ENDE=20271205 (Caused by
 Kreis Warendorf;ok;0;
